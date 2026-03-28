@@ -77,6 +77,8 @@ app.include_router(quotes.router, prefix="/api/quotes", tags=["Quotes"])
 app.include_router(orders.router, prefix="/api/orders", tags=["Orders"])
 app.include_router(compliance.router, prefix="/api/compliance", tags=["Compliance"])
 app.include_router(admin.router, prefix="/api/admin", tags=["Admin"])
+app.include_router(payments.router, prefix="/payments", tags=["payments"])
+
 
 
 def main():

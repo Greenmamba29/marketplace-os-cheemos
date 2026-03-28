@@ -24,6 +24,7 @@ export default function Layout() {
   const navItems = [
     { path: '/cas', label: 'CAS Directory', icon: Search },
     { path: '/market-intel', label: 'Market Intel', icon: BarChart3 },
+    { path: '/pricing', label: 'Pricing', icon: ShoppingCart },
     ...(isAuthenticated ? [
       { path: '/dashboard', label: 'Dashboard', icon: User },
       { path: '/compliance', label: 'Compliance', icon: Shield },

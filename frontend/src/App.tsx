@@ -11,6 +11,7 @@ import MarketIntel from '@/pages/MarketIntel';
 import ComplianceReports from '@/pages/ComplianceReports';
 import Login from '@/pages/Login';
 import Register from '@/pages/Register';
+import Pricing from '@/pages/Pricing';
 import NotFound from '@/pages/NotFound';
 
 // Protected route component
@@ -37,6 +38,7 @@ function App() {
       <Route path="/cas/:casNumber" element={<ChemicalDetail />} />
       <Route path="/chemical/:id" element={<ChemicalDetail />} />
       <Route path="/market-intel" element={<MarketIntel />} />
+      <Route path="/pricing" element={<Pricing />} />
       <Route path="/login" element={<Login />} />
       <Route path="/register" element={<Register />} />
       
